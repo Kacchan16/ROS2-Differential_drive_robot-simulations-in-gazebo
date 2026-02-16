@@ -1,0 +1,16 @@
+# Colcon build artifacts
+**/build/
+**/install/
+**/log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# COLCON_IGNORE files
+COLCON_IGNORE
+
+# IDE
+.vscode/
+.idea/

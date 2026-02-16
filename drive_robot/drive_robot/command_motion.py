@@ -49,15 +49,10 @@ class SendCommands(Node):
 
 
             if msg.linear.x == 0.0 and msg.angular.z == 0.0:
-                self.get_logger().info("Stopping the robot")
-                self.cmd_vel_pub_.publish(msg)  
-                self.timer_.cancel()  
-                
-                raise Exception(f'End of positions!')  
-                return  
+                self.get_logger().info("Stopping the robot briefly")  
                  
 
-            self.cmd_vel_pub_.publish(msg)     
+            self.cmd_vel_pub_.publish(msg) 
 
 
 def main(args=None):
